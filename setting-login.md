@@ -9,6 +9,8 @@
 　　　　GITHUB_SECRRET=#{GithubのClient Secrete}
 ````
 
+
+
 ### How to Login 
 - Get Client ID and SecreteKey from Git
  - Settings -> Oauth Application -> Developer applications -> Register new application
