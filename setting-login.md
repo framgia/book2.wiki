@@ -6,7 +6,7 @@
 - .env に以下を追記
 ````
 　　　　GITHUB_KEY=#{GithubのClient ID}
-　　　　GITHUB_SECRRET=#{GithubのClient Secrete}
+　　　　GITHUB_SECRRET=#{GithubのClient Secret}
 ````
 
 
@@ -19,5 +19,5 @@
 - add .env 
 ````
 　　　　GITHUB_KEY=#{Client ID}
-　　　　GITHUB_SECRRET=#{Client Secrete}
+　　　　GITHUB_SECRRET=#{Client Secret}
 ````
