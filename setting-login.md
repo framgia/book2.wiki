@@ -3,6 +3,9 @@
  - Settings -> Oauth Application -> Developer applications -> Register new application
  - https://github.com/settings/applications
 
+- CallbackURLは以下を指定(localhost:3000の場合)
+ - http://localhost:3000/users/auth/github/callback
+
 - .env に以下を追記
 ````
 　　　　GITHUB_KEY=#{GithubのClient ID}
