@@ -11,9 +11,11 @@
 　　　　GITHUB_KEY=#{GithubのClient ID}
 　　　　GITHUB_SECRRET=#{GithubのClient Secret}
 ````
-
-
-
+- .envが効かない場合は以下のコマンドで環境変数に追加
+````
+export GITHUB_KEY=#{GithubのClient ID}
+export GITHUB_SECRRET=#{GithubのClient Secret}
+````
 ### How to Login 
 - Get Client ID and SecreteKey from Git
  - Settings -> Oauth Application -> Developer applications -> Register new application
