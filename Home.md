@@ -7,4 +7,4 @@ Welcome to the book2 wiki!
    admins:
     - yamadataro
 ````
-- http://localhost:3000/admin/にアクセス
+- http://localhost:3000/admin/receiptsにアクセス
